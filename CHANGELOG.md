@@ -10,7 +10,9 @@ runtime version (declared as a dependency in `requirements.txt`).
 
 ## [Unreleased]
 
-_No changes yet. Bug fixes for the next 1.2.x patch release will be listed here._
+### Changed
+
+- Requires `dsviper >= 1.2.34`, which loads a commit faster.
 
 ## [1.2.0] - 2026-06-17
 

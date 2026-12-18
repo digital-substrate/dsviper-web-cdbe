@@ -1,2 +1,2 @@
-dsviper>=1.2.23,<2
+dsviper>=1.2.34,<2
 flask>=3.0
